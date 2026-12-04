@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "generated_at_utc": "2026-12-04T21:37:37Z",
+  "run_stamp": "20261204T213129Z",
+  "as_of_trade_date": "2026-12-04",
+  "shard_files": 18,
+  "downloaded_symbols": 949,
+  "miss_symbols": 1,
+  "kline_symbols": 232,
+  "period": "2y"
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 96,
+   "ranked_hits": 96,
+   "patterns": {
+    "破底翻确认": 44,
+    "假突破确认": 52
+   },
+   "stats": {
+    "pool_in_shard": 893,
+    "liquid": 874,
+    "too_few_bars": 10,
+    "hits": 96
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 150,
+   "ranked_hits": 84,
+   "patterns": {
+    "破底翻回踩提醒": 44,
+    "假突破回抽提醒（做空）": 40
+   },
+   "stats": {
+    "pool_in_shard": 794,
+    "liquid": 779,
+    "too_few_bars": 13,
+    "hits": 150
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 1,
+   "ranked_hits": 1,
+   "patterns": {
+    "VCP": 1
+   },
+   "stats": {
+    "pool_in_shard": 893,
+    "liquid": 874,
+    "too_few_bars": 15,
+    "hits": 1
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 60,
+   "ranked_hits": 60,
+   "patterns": {
+    "雙頂→右側回調買點": 41,
+    "雙底→右肩回調賣點": 19
+   },
+   "stats": {
+    "pool_in_shard": 794,
+    "liquid": 779,
+    "too_few_bars": 2,
+    "hits": 60
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 8,
+   "ranked_hits": 8,
+   "patterns": {
+    "動量回調買點（第2波段）": 4,
+    "動量回調買點（第1波段）": 4
+   },
+   "stats": {
+    "pool_in_shard": 949,
+    "liquid": 930,
+    "too_few_bars": 18,
+    "hits": 8
+   }
+  }
+ }
+}
