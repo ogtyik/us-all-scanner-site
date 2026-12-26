@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "generated_at_utc": "2026-12-26T04:01:19Z",
+  "run_stamp": "20261226T035705Z",
+  "as_of_trade_date": "2026-12-24",
+  "as_of_basis": "mode",
+  "stale_days": 2,
+  "shard_files": 18,
+  "downloaded_symbols": 1433,
+  "expected_symbols": 1433,
+  "coverage": 1.0,
+  "miss_symbols": 0,
+  "kline_symbols": 262,
+  "period": "5y",
+  "kline_period": "2y",
+  "confluence_window_days": 3,
+  "confluence_hits": 8,
+  "conflict_hits": 2,
+  "scanner_order": [
+   "fake_breakout",
+   "pullback",
+   "vcp",
+   "head_shoulder",
+   "momentum",
+   "bottom_base"
+  ],
+  "scanner_labels": {
+   "fake_breakout": "假突破/破底翻",
+   "pullback": "回調買賣點",
+   "vcp": "VCP/杯柄",
+   "head_shoulder": "雙頂雙底回調",
+   "momentum": "動量回調買點",
+   "bottom_base": "底部橫盤/歷史低點base"
+  },
+  "counts": {
+   "fake_breakout": {
+    "raw": 133,
+    "ranked": 133
+   },
+   "pullback": {
+    "raw": 47,
+    "ranked": 43
+   },
+   "vcp": {
+    "raw": 75,
+    "ranked": 75
+   },
+   "head_shoulder": {
+    "raw": 1,
+    "ranked": 1
+   },
+   "momentum": {
+    "raw": 23,
+    "ranked": 23
+   },
+   "bottom_base": {
+    "raw": 15,
+    "ranked": 15
+   }
+  }
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 133,
+   "ranked_hits": 133,
+   "patterns": {
+    "破底翻确认": 79,
+    "假突破确认": 54
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 9,
+    "hits": 133
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 47,
+   "ranked_hits": 43,
+   "patterns": {
+    "假突破回抽提醒（做空）": 31,
+    "破底翻回踩提醒": 12
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 17,
+    "hits": 47
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 75,
+   "ranked_hits": 75,
+   "patterns": {
+    "VCP": 75
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 19,
+    "hits": 75
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 1,
+   "ranked_hits": 1,
+   "patterns": {
+    "雙頂回調買點（突破小箱體）": 1
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 3,
+    "hits": 1
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 23,
+   "ranked_hits": 23,
+   "patterns": {
+    "動量回調買點（第2波段）": 13,
+    "動量回調買點（第1波段）": 10
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 25,
+    "hits": 23
+   }
+  },
+  "bottom_base": {
+   "label": "底部橫盤（歷史低點base）",
+   "raw_hits": 15,
+   "ranked_hits": 15,
+   "patterns": {
+    "底部橫盤·中軸突破": 8,
+    "底部橫盤·觀測中待突破": 4,
+    "底部橫盤·破底翻當日": 2,
+    "底部橫盤·剛突破盤整區": 1
+   },
+   "stats": {
+    "pool_in_shard": 1433,
+    "liquid": 1409,
+    "too_few_bars": 28,
+    "hits": 15
+   }
+  }
+ }
+}
